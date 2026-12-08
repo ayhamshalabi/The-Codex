@@ -1,4 +1,4 @@
-def create_earthdef() -> str:
+def create_earth() -> str:
 	return "Earth element created"
 
 def create_air() -> str:
